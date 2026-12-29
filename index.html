@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Branching clinical cases</title>
+<meta name="claude:search" content="An interactive patient-simulation app for medical teaching. Learners read a bedside monitor, choose what to do, and follow the consequences through branching steps to a debrief with a decision map and references. Teachers can write, check and export their own cases. White pages with a dark plum monitor and vermilion accents; similar to a virtual patient or choose-your-own-path case.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top"><a href="#cases" class="brand">Branching clinical cases</a><nav><a href="#cases">Cases</a><a href="#write">Write a case</a></nav></header>
+<main id="main" tabindex="-1"><noscript>This app needs JavaScript.</noscript></main>
+<footer class="foot">For teaching and formative self-assessment only. Patients are fictional. This is not a substitute for clinical judgement or local protocols.</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/engine.js"></script>
+<script src="cases/anaphylaxis.js"></script>
+<script src="cases/organophosphorus.js"></script>
+<script src="cases/dka.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
